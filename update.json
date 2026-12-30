@@ -1,7 +1,7 @@
 {
-  "versionCode": 212,
-  "versionName": "TS Pro v212",
-  "apkUrl": "https:\/\/github.com\/KMCOfficial\/ts-pro-updates\/releases\/download\/v212\/TS-Pro_3.0.apk",
-  "changelog": "- Fix AutoReboot at night\n- Fix some layout issue\n- Fix remote sales monitoring\n- Added export to tarp support\n\n\nMoy Buere\nFor Gcash Donations: 09487259068",
-  "updatedAt": "2026-12-29T15:44:04Z"
+  "versionCode": 214,
+  "versionName": "TS Pro v214",
+  "apkUrl": "https:\/\/github.com\/KMCOfficial\/ts-pro-updates\/releases\/download\/v214\/TS-Pro_v214.apk",
+  "changelog": "- Fix Customer Remote Login Cant Access Portal\n\nMoy Buere\n09487259068\nbueremoses@gmail.com",
+  "updatedAt": "2026-12-30T03:12:20Z"
 }
