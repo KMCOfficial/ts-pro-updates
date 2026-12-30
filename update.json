@@ -1,7 +1,7 @@
 {
-  "versionCode": 221,
-  "versionName": "TS Pro v221",
-  "apkUrl": "https:\/\/github.com\/KMCOfficial\/ts-pro-updates\/releases\/download\/v221\/TS-Pro_v221.apk",
-  "changelog": "- Updated Remote UI\n- Remove some useless buttons\n- Panel lock only when remote is unavailable\n\n\nFB: Moy Buere\nGcash: 09487259068",
-  "updatedAt": "2026-12-30T13:39:56Z"
+  "versionCode": 222,
+  "versionName": "TS Pro v222",
+  "apkUrl": "https:\/\/github.com\/KMCOfficial\/ts-pro-updates\/releases\/download\/v222\/TS-Pro_v222.apk",
+  "changelog": "- Added Remoter Router Portal Update\n- Fix some bugs\n\n\nMoy Buere\nGcash:09487259068",
+  "updatedAt": "2026-12-30T14:53:28Z"
 }
