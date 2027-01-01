@@ -1,7 +1,7 @@
 {
-  "versionCode": 226,
-  "versionName": "TS Pro v226",
-  "apkUrl": "https:\/\/github.com\/KMCOfficial\/ts-pro-updates\/releases\/download\/v226\/TS-Pro_v226.apk",
-  "changelog": "- Added remote pause limit(0 = Unli)\n- Fix telemetry UI\n- Relayout Studio and Remote UI\n\n\nMoy Buere",
-  "updatedAt": "2027-01-01T13:46:00Z"
+  "versionCode": 227,
+  "versionName": "TS Pro v227",
+  "apkUrl": "https:\/\/github.com\/KMCOfficial\/ts-pro-updates\/releases\/download\/v227\/TS-Pro_3.0.apk",
+  "changelog": "- Fix wrong version code \n- All features patch in v226 remained untouched\n\nMoy Buere",
+  "updatedAt": "2027-01-01T13:52:13Z"
 }
