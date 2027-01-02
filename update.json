@@ -1,7 +1,7 @@
 {
-  "versionCode": 229,
-  "versionName": "TS Pro v229",
-  "apkUrl": "https:\/\/github.com\/KMCOfficial\/ts-pro-updates\/releases\/download\/v229\/TS_Pro_v229.apk",
-  "changelog": "- Fix Error In Update",
-  "updatedAt": "2027-01-02T10:51:20Z"
+  "versionCode": 230,
+  "versionName": "TS Pro v230",
+  "apkUrl": "https:\/\/github.com\/KMCOfficial\/ts-pro-updates\/releases\/download\/v230\/TS_Pro_v230.apk",
+  "changelog": "- Fix auto login selector\n- Fix remote portal push\n- Relayou UI\n- Improved some function\n\nMoy Buere",
+  "updatedAt": "2027-01-02T18:47:53Z"
 }
